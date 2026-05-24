@@ -350,14 +350,16 @@ export default function Hero() {
 
         @media (max-width: 900px) {
           .hero-grid {
-            gridTemplateColumns: 1fr !important;
+            grid-template-columns: 1fr !important;
             text-align: center;
           }
           .hero-grid > div {
-            alignItems: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
           }
           .right-hero-card {
-            max-width: 450px;
+            max-width: 100% !important;
             width: 100%;
             margin: 0 auto;
           }

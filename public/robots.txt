@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://manmishra7905-ship-it.github.io/My-Portfolio/sitemap.xml

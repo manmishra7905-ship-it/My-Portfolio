@@ -194,7 +194,7 @@ export default function Experience() {
         /* Mobile Responsive details */
         @media (max-width: 768px) {
           .timeline-center-line {
-            left: '20px' !important;
+            left: 20px !important;
             transform: none !important;
           }
           .timeline-node {
