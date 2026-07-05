@@ -178,7 +178,7 @@ export default function Contact() {
               <div>
                 <span style={{ fontSize: '0.75rem', color: 'var(--text-secondary)', textTransform: 'uppercase', letterSpacing: '0.05em' }}>Address</span>
                 <p style={{ fontSize: '0.88rem', fontWeight: 600, lineHeight: 1.4 }}>
-                  Mariahu, Jaunpur, UP
+                  Narkar Home, Pipeline Rd, Sai Nath Nagar, Louis Wadi, Thane West, Thane, Maharashtra 400604
                 </p>
               </div>
             </div>

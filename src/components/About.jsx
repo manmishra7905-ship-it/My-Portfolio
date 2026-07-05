@@ -18,7 +18,7 @@ export default function About() {
     { label: "Category", value: "General" },
     { label: "Nationality", value: "Indian" },
     { label: "Languages", value: "Hindi, English" },
-    { label: "Address", value: "Mariahu, Jaunpur, UP" },
+    { label: "Address", value: "Thane, Maharashtra" },
   ];
 
   return (
