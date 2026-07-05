@@ -121,7 +121,7 @@ export default function Contact() {
           {/* Social cards list */}
           <div style={{ display: 'flex', flexDirection: 'column', gap: '15px' }}>
             <a 
-              href="mailto:mishraman@outlook.com"
+              href="mailto:manmishra7905@gmail.com"
               className="glass-panel social-item"
               style={{
                 padding: '20px 25px',
@@ -137,7 +137,7 @@ export default function Contact() {
               <div style={{ color: 'var(--accent-cyan)' }}><Mail size={22} /></div>
               <div>
                 <span style={{ fontSize: '0.75rem', color: 'var(--text-secondary)', textTransform: 'uppercase', letterSpacing: '0.05em' }}>Email Me</span>
-                <p style={{ fontSize: '1rem', fontWeight: 600 }}>mishraman@outlook.com</p>
+                <p style={{ fontSize: '1rem', fontWeight: 600 }}>manmishra7905@gmail.com</p>
               </div>
             </a>
 
